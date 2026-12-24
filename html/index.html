@@ -1,72 +1,58 @@
-<!DOCTYPE html>
-<!-- Sign in with an existing player account. -->
-<html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sign in | Arcade Hub</title>
-    <link rel="stylesheet" href="../css/style.css">
-  </head>
-  <body>
-    <header class="topbar">
-      <a class="brand" href="index.html">◆ ARCADE<span>HUB</span></a>
-      <nav>
-        <a href="index.html">Sign in</a>
-        <a href="register.html">Register</a>
-      </nav>
-    </header>
+<!DOCTYPE html> <!-- Déclaration HTML5 -->
+<!-- Connexion à un compte existant -->
+<html lang="en"> <!-- Document en anglais -->
+  <head> <!-- Métadonnées -->
+    <meta charset="UTF-8"> <!-- Encodage UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adaptation aux écrans mobiles -->
+    <title>Sign in | Arcade Hub</title> <!-- Titre de l’onglet -->
+    <link rel="stylesheet" href="../css/style.css"> <!-- Feuille de styles commune -->
+  </head> <!-- Fin · métadonnées -->
+  <body> <!-- Contenu visible -->
+    <header class="topbar"> <!-- Barre supérieure -->
+      <a class="brand" href="index.html">◆ ARCADE<span>HUB</span></a> <!-- Logo cliquable -->
+      <nav> <!-- Navigation -->
+        <a href="index.html">Sign in</a> <!-- Lien de navigation -->
+        <a href="register.html">Register</a> <!-- Lien de navigation -->
+      </nav> <!-- Fin · navigation -->
+    </header> <!-- Fin · barre supérieure -->
 
-    <main>
-      <!-- Player introduction and account form -->
-      <section class="auth-layout">
-        <div class="hero-copy">
-          <span class="eyebrow">WELCOME TO YOUR ARCADE</span>
-          <h1>Play. Improve.<br><span>Beat your best.</span></h1>
-          <p>Two challenges. One player profile. Compare your scores with other players on this browser.</p>
-          <div class="feature-list">
-            <span>★ Two games</span>
-            <span>★ Personal scores</span>
-            <span>★ Progress history</span>
-          </div>
-        </div>
-        <!-- Account details and validation feedback -->
-        <section class="panel auth-card">
-          <p class="eyebrow">PLAYER LOGIN</p>
-          <h2>Welcome back</h2>
-          <p class="muted">Sign in to track your scores and achievements.</p>
-          <!-- Credentials for an existing player -->
-          <form id="loginForm">
-            <label for="loginEmail">Email</label>
-            <input
-              id="loginEmail"
-              name="email"
-              type="email"
-              placeholder="player@example.com"
-              autocomplete="email"
-              required
-            >
-            <label for="loginPassword">Password</label>
-            <input
-              id="loginPassword"
-              name="password"
-              type="password"
-              placeholder="Enter your password"
-              required
-              autocomplete="current-password"
-            >
-            <p class="feedback" id="loginMessage" aria-live="polite"></p>
-            <button class="button primary" type="submit">Sign in</button>
-          </form>
-          <p class="switch">New player? <a href="register.html">Create an account</a></p>
-        </section>
-      </section>
-    </main>
+    <main> <!-- Contenu principal -->
+      <!-- Présentation et formulaire -->
+      <section class="auth-layout"> <!-- Espace de connexion ou d’inscription -->
+        <div class="hero-copy"> <!-- Introduction -->
+          <span class="eyebrow">WELCOME TO YOUR ARCADE</span> <!-- Surtitre -->
+          <h1>Play. Improve.<br><span>Beat your best.</span></h1> <!-- Titre principal -->
+          <p>Two challenges. One player profile. Compare your scores with other players on this browser.</p> <!-- Présentation -->
+          <div class="feature-list"> <!-- Avantages du compte -->
+            <span>★ Two games</span> <!-- Libellé -->
+            <span>★ Personal scores</span> <!-- Libellé -->
+            <span>★ Progress history</span> <!-- Libellé -->
+          </div> <!-- Fin · groupe de commandes -->
+        </div> <!-- Fin · groupe de commandes -->
+        <!-- Compte et validation -->
+        <section class="panel auth-card"> <!-- Accès au compte -->
+          <p class="eyebrow">PLAYER LOGIN</p> <!-- Surtitre -->
+          <h2>Welcome back</h2> <!-- Titre de section -->
+          <p class="muted">Sign in to track your scores and achievements.</p> <!-- Information secondaire -->
+          <!-- Identifiants du joueur -->
+          <form id="loginForm"> <!-- Formulaire de connexion -->
+            <label for="loginEmail">Email</label> <!-- Libellé · courriel de connexion -->
+            <input id="loginEmail" name="email" type="email" placeholder="player@example.com" autocomplete="email" required > <!-- Courriel de connexion -->
+            <label for="loginPassword">Password</label> <!-- Libellé · mot de passe -->
+            <input id="loginPassword" name="password" type="password" placeholder="Enter your password" required autocomplete="current-password" > <!-- Mot de passe -->
+            <p class="feedback" id="loginMessage" aria-live="polite"></p> <!-- Retour de connexion -->
+            <button class="button primary" type="submit">Sign in</button> <!-- Valide le formulaire -->
+          </form> <!-- Fin · formulaire -->
+          <p class="switch">New player? <a href="register.html">Create an account</a></p> <!-- Changement de formulaire -->
+        </section> <!-- Fin · section -->
+      </section> <!-- Fin · section -->
+    </main> <!-- Fin · contenu principal -->
 
-    <footer class="footer">
-      <p>ARCADE HUB · JavaScript + DOM · Chapter B</p>
-      <p>Browser-only learning project</p>
-    </footer>
-    <script src="../js/common.js"></script>
-    <script src="../js/auth.js"></script>
-  </body>
-</html>
+    <footer class="footer"> <!-- Pied de page -->
+      <p>ARCADE HUB · JavaScript + DOM · Chapter B</p> <!-- Référence du projet -->
+      <p>Browser-only learning project</p> <!-- Projet pédagogique local -->
+    </footer> <!-- Fin · pied de page -->
+    <script src="../js/common.js"></script> <!-- Charge les fonctions communes -->
+    <script src="../js/auth.js"></script> <!-- Script de la page -->
+  </body> <!-- Fin · contenu visible -->
+</html> <!-- Fin · document en anglais -->

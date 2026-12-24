@@ -1,138 +1,138 @@
-<!DOCTYPE html>
-<!-- Browse games, player statistics and past results. -->
-<html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashboard | Arcade Hub</title>
-    <link rel="stylesheet" href="../css/style.css">
-  </head>
-  <body>
-    <header class="topbar">
-      <a class="brand" href="dashboard.html">◆ ARCADE<span>HUB</span></a>
-      <nav aria-label="Main navigation">
-        <a href="dashboard.html">Dashboard</a>
-        <a href="catch.html">Catch the Star</a>
-        <a href="memory.html">Memory Match</a>
-        <a href="dashboard.html#history">Scores</a>
-      </nav>
-    </header>
+<!DOCTYPE html> <!-- Déclaration HTML5 -->
+<!-- Jeux et résultats -->
+<html lang="en"> <!-- Document en anglais -->
+  <head> <!-- Métadonnées -->
+    <meta charset="UTF-8"> <!-- Encodage UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adaptation aux écrans mobiles -->
+    <title>Dashboard | Arcade Hub</title> <!-- Titre de l’onglet -->
+    <link rel="stylesheet" href="../css/style.css"> <!-- Feuille de styles commune -->
+  </head> <!-- Fin · métadonnées -->
+  <body> <!-- Contenu visible -->
+    <header class="topbar"> <!-- Barre supérieure -->
+      <a class="brand" href="dashboard.html">◆ ARCADE<span>HUB</span></a> <!-- Logo cliquable -->
+      <nav aria-label="Main navigation"> <!-- Navigation -->
+        <a href="dashboard.html">Dashboard</a> <!-- Lien de navigation -->
+        <a href="catch.html">Catch the Star</a> <!-- Lien de navigation -->
+        <a href="memory.html">Memory Match</a> <!-- Lien de navigation -->
+        <a href="dashboard.html#history">Scores</a> <!-- Lien de navigation -->
+      </nav> <!-- Fin · navigation -->
+    </header> <!-- Fin · barre supérieure -->
 
-    <main>
-      <!-- Page title and instructions -->
-      <section class="page-heading">
-        <p class="eyebrow">YOUR PLAYER SPACE</p>
-        <h1>Ready for your <span>next challenge?</span></h1>
-        <p>Choose your game and improve your personal best.</p>
-      </section>
-      <!-- Personal totals filled by dashboard.js -->
-      <section class="stats" aria-label="Player statistics">
+    <main> <!-- Contenu principal -->
+      <!-- Titre et consignes -->
+      <section class="page-heading"> <!-- Présentation de la page -->
+        <p class="eyebrow">YOUR PLAYER SPACE</p> <!-- Surtitre -->
+        <h1>Ready for your <span>next challenge?</span></h1> <!-- Titre principal -->
+        <p>Choose your game and improve your personal best.</p> <!-- Présentation -->
+      </section> <!-- Fin · section -->
+      <!-- Totaux calculés par le script -->
+      <section class="stats" aria-label="Player statistics"> <!-- Statistiques personnelles -->
 
-        <article class="panel stat">
-          <span class="muted">Player</span>
-          <strong id="playerName">Guest</strong>
-        </article>
+        <article class="panel stat"> <!-- Statistique personnelle -->
+          <span class="muted">Player</span> <!-- Information secondaire -->
+          <strong id="playerName">Guest</strong> <!-- Nom du joueur -->
+        </article> <!-- Fin · fiche -->
 
-        <article class="panel stat">
-          <span class="muted">Games played</span>
-          <strong id="gamesPlayed">—</strong>
-        </article>
+        <article class="panel stat"> <!-- Statistique personnelle -->
+          <span class="muted">Games played</span> <!-- Information secondaire -->
+          <strong id="gamesPlayed">—</strong> <!-- Nombre de parties -->
+        </article> <!-- Fin · fiche -->
 
-        <article class="panel stat">
-          <span class="muted">Total points</span>
-          <strong id="totalPoints">—</strong>
-        </article>
+        <article class="panel stat"> <!-- Statistique personnelle -->
+          <span class="muted">Total points</span> <!-- Information secondaire -->
+          <strong id="totalPoints">—</strong> <!-- Cumul des points -->
+        </article> <!-- Fin · fiche -->
 
-        <article class="panel stat">
-          <span class="muted">Last activity</span>
-          <strong id="lastActivity">—</strong>
-        </article>
-      </section>
-      <!-- Two playable games and two upcoming titles -->
-      <section class="section">
-        <div class="section-heading">
-          <h2>Pick a game</h2>
-          <span class="muted">2 playable games</span>
-        </div>
-        <div class="games-grid">
+        <article class="panel stat"> <!-- Statistique personnelle -->
+          <span class="muted">Last activity</span> <!-- Information secondaire -->
+          <strong id="lastActivity">—</strong> <!-- Dernière activité -->
+        </article> <!-- Fin · fiche -->
+      </section> <!-- Fin · section -->
+      <!-- Deux jeux disponibles et deux à venir -->
+      <section class="section"> <!-- Sélection des jeux -->
+        <div class="section-heading"> <!-- En-tête de section -->
+          <h2>Pick a game</h2> <!-- Titre de section -->
+          <span class="muted">2 playable games</span> <!-- Information secondaire -->
+        </div> <!-- Fin · groupe de commandes -->
+        <div class="games-grid"> <!-- Catalogue des jeux -->
 
-          <article class="game-card">
-            <img src="../img/catch.svg" alt="Star target in a night sky">
-            <div class="game-copy">
-              <span class="chip">SPEED GAME</span>
-              <h3>Catch the Star</h3>
-              <p>Click the moving star to score before time runs out. Choose your difficulty.</p>
-              <a class="button primary" href="catch.html">Open game</a>
-            </div>
-          </article>
+          <article class="game-card"> <!-- Fiche de jeu -->
+            <img src="../img/catch.svg" alt="Star target in a night sky"> <!-- Illustration du jeu -->
+            <div class="game-copy"> <!-- Présentation du jeu -->
+              <span class="chip">SPEED GAME</span> <!-- Catégorie ou disponibilité -->
+              <h3>Catch the Star</h3> <!-- Sous-titre -->
+              <p>Click the moving star to score before time runs out. Choose your difficulty.</p> <!-- Présentation -->
+              <a class="button primary" href="catch.html">Open game</a> <!-- Ouvre le jeu -->
+            </div> <!-- Fin · groupe de commandes -->
+          </article> <!-- Fin · fiche -->
 
-          <article class="game-card">
-            <img src="../img/memory.svg" alt="Pairs of colorful game cards">
-            <div class="game-copy">
-              <span class="chip">BRAIN GAME</span>
-              <h3>Memory Match</h3>
-              <p>Flip cards, remember their symbols and match all pairs with fewer moves.</p>
-              <a class="button primary" href="memory.html">Open game</a>
-            </div>
-          </article>
+          <article class="game-card"> <!-- Fiche de jeu -->
+            <img src="../img/memory.svg" alt="Pairs of colorful game cards"> <!-- Illustration du jeu -->
+            <div class="game-copy"> <!-- Présentation du jeu -->
+              <span class="chip">BRAIN GAME</span> <!-- Catégorie ou disponibilité -->
+              <h3>Memory Match</h3> <!-- Sous-titre -->
+              <p>Flip cards, remember their symbols and match all pairs with fewer moves.</p> <!-- Présentation -->
+              <a class="button primary" href="memory.html">Open game</a> <!-- Ouvre le jeu -->
+            </div> <!-- Fin · groupe de commandes -->
+          </article> <!-- Fin · fiche -->
 
-          <article class="game-card upcoming">
-            <div class="placeholder-art">♟</div>
-            <div class="game-copy">
-              <span class="chip">COMING SOON</span>
-              <h3>Strategy Quest</h3>
-              <p>A strategy challenge for future development.</p>
-              <span class="button disabled">In development</span>
-            </div>
-          </article>
+          <article class="game-card upcoming"> <!-- Jeu à venir -->
+            <div class="placeholder-art">♟</div> <!-- Illustration provisoire -->
+            <div class="game-copy"> <!-- Présentation du jeu -->
+              <span class="chip">COMING SOON</span> <!-- Catégorie ou disponibilité -->
+              <h3>Strategy Quest</h3> <!-- Sous-titre -->
+              <p>A strategy challenge for future development.</p> <!-- Présentation -->
+              <span class="button disabled">In development</span> <!-- Jeu indisponible -->
+            </div> <!-- Fin · groupe de commandes -->
+          </article> <!-- Fin · fiche -->
 
-          <article class="game-card upcoming">
-            <div class="placeholder-art">?</div>
-            <div class="game-copy">
-              <span class="chip">COMING SOON</span>
-              <h3>Quiz Master</h3>
-              <p>Trivia questions and bonus rounds.</p>
-              <span class="button disabled">In development</span>
-            </div>
-          </article>
-        </div>
-      </section>
-      <!-- Filter the latest results by player -->
-      <section class="panel history" id="history">
-        <h2>Recent activity</h2>
-        <p class="muted">Up to 15 recent scores on this browser.</p>
-        <label for="historyFilter">Show scores for</label>
-        <select id="historyFilter">
-          <option value="all">All players</option>
-          <option value="mine">Only me</option>
-        </select>
-        <div class="table-scroll" tabindex="0" role="region" aria-label="Recent scores">
-          <table>
-            <thead>
-              <tr>
-                <th>Player</th>
-                <th>Game</th>
-                <th>Score</th>
-                <th>Details</th>
-                <th>Date</th>
-              </tr>
-            </thead>
-            <tbody id="historyBody">
-              <tr>
-                <td colspan="5">No recorded games yet</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <button id="logoutButton" type="button" class="button secondary">Log out</button>
-      </section>
-    </main>
+          <article class="game-card upcoming"> <!-- Jeu à venir -->
+            <div class="placeholder-art">?</div> <!-- Illustration provisoire -->
+            <div class="game-copy"> <!-- Présentation du jeu -->
+              <span class="chip">COMING SOON</span> <!-- Catégorie ou disponibilité -->
+              <h3>Quiz Master</h3> <!-- Sous-titre -->
+              <p>Trivia questions and bonus rounds.</p> <!-- Présentation -->
+              <span class="button disabled">In development</span> <!-- Jeu indisponible -->
+            </div> <!-- Fin · groupe de commandes -->
+          </article> <!-- Fin · fiche -->
+        </div> <!-- Fin · groupe de commandes -->
+      </section> <!-- Fin · section -->
+      <!-- Filtrage des derniers scores -->
+      <section class="panel history" id="history"> <!-- Historique des scores -->
+        <h2>Recent activity</h2> <!-- Titre de section -->
+        <p class="muted">Up to 15 recent scores on this browser.</p> <!-- Information secondaire -->
+        <label for="historyFilter">Show scores for</label> <!-- Libellé · filtre par joueur -->
+        <select id="historyFilter"> <!-- Filtre par joueur -->
+          <option value="all">All players</option> <!-- Choix proposé -->
+          <option value="mine">Only me</option> <!-- Choix proposé -->
+        </select> <!-- Fin · liste de choix -->
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Recent scores"> <!-- Zone de défilement -->
+          <table> <!-- Tableau des scores -->
+            <thead> <!-- En-tête du tableau -->
+              <tr> <!-- Ligne du tableau -->
+                <th>Player</th> <!-- Titre de colonne -->
+                <th>Game</th> <!-- Titre de colonne -->
+                <th>Score</th> <!-- Titre de colonne -->
+                <th>Details</th> <!-- Titre de colonne -->
+                <th>Date</th> <!-- Titre de colonne -->
+              </tr> <!-- Fin · ligne du tableau -->
+            </thead> <!-- Fin · en-tête du tableau -->
+            <tbody id="historyBody"> <!-- Résultats à remplir -->
+              <tr> <!-- Ligne du tableau -->
+                <td colspan="5">No recorded games yet</td> <!-- Historique vide -->
+              </tr> <!-- Fin · ligne du tableau -->
+            </tbody> <!-- Fin · corps du tableau -->
+          </table> <!-- Fin · tableau des scores -->
+        </div> <!-- Fin · groupe de commandes -->
+        <button id="logoutButton" type="button" class="button secondary">Log out</button> <!-- Déconnexion -->
+      </section> <!-- Fin · section -->
+    </main> <!-- Fin · contenu principal -->
 
-    <footer class="footer">
-      <p>ARCADE HUB · JavaScript + DOM · Chapter B</p>
-      <p>Browser-only learning project</p>
-    </footer>
-    <script src="../js/common.js"></script>
-    <script src="../js/dashboard.js"></script>
-  </body>
-</html>
+    <footer class="footer"> <!-- Pied de page -->
+      <p>ARCADE HUB · JavaScript + DOM · Chapter B</p> <!-- Référence du projet -->
+      <p>Browser-only learning project</p> <!-- Projet pédagogique local -->
+    </footer> <!-- Fin · pied de page -->
+    <script src="../js/common.js"></script> <!-- Charge les fonctions communes -->
+    <script src="../js/dashboard.js"></script> <!-- Script de la page -->
+  </body> <!-- Fin · contenu visible -->
+</html> <!-- Fin · document en anglais -->

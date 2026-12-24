@@ -1,83 +1,83 @@
-<!DOCTYPE html>
-<!-- Catch a moving star during a timed round. -->
-<html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Catch the Star | Arcade Hub</title>
-    <link rel="stylesheet" href="../css/style.css">
-  </head>
-  <body>
-    <header class="topbar">
-      <a class="brand" href="dashboard.html">◆ ARCADE<span>HUB</span></a>
-      <nav aria-label="Main navigation">
-        <a href="dashboard.html">Dashboard</a>
-        <a href="catch.html">Catch the Star</a>
-        <a href="memory.html">Memory Match</a>
-        <a href="dashboard.html#history">Scores</a>
-      </nav>
-    </header>
+<!DOCTYPE html> <!-- Déclaration HTML5 -->
+<!-- Défi chronométré -->
+<html lang="en"> <!-- Document en anglais -->
+  <head> <!-- Métadonnées -->
+    <meta charset="UTF-8"> <!-- Encodage UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adaptation aux écrans mobiles -->
+    <title>Catch the Star | Arcade Hub</title> <!-- Titre de l’onglet -->
+    <link rel="stylesheet" href="../css/style.css"> <!-- Feuille de styles commune -->
+  </head> <!-- Fin · métadonnées -->
+  <body> <!-- Contenu visible -->
+    <header class="topbar"> <!-- Barre supérieure -->
+      <a class="brand" href="dashboard.html">◆ ARCADE<span>HUB</span></a> <!-- Logo cliquable -->
+      <nav aria-label="Main navigation"> <!-- Navigation -->
+        <a href="dashboard.html">Dashboard</a> <!-- Lien de navigation -->
+        <a href="catch.html">Catch the Star</a> <!-- Lien de navigation -->
+        <a href="memory.html">Memory Match</a> <!-- Lien de navigation -->
+        <a href="dashboard.html#history">Scores</a> <!-- Lien de navigation -->
+      </nav> <!-- Fin · navigation -->
+    </header> <!-- Fin · barre supérieure -->
 
-    <main>
-      <!-- Page title and instructions -->
-      <section class="page-heading">
-        <a href="dashboard.html" class="back-link">← Back to dashboard</a>
-        <p class="eyebrow">SPEED CHALLENGE</p>
-        <h1>Catch <span>the Star</span></h1>
-        <p>Choose a level, start the timer and catch the moving target as often as possible.</p>
-      </section>
-      <!-- Controls and playing area -->
-      <section class="game-layout">
-        <div class="panel game-main">
-          <div class="game-toolbar">
-            <div>
-              <label for="difficulty">Difficulty</label>
-              <select id="difficulty">
-                <option value="easy">Easy</option>
-                <option value="medium">Medium</option>
-                <option value="hard">Hard</option>
-              </select>
-            </div>
-            <button id="startCatch" class="button primary" type="button">Start game</button>
-            <button id="resetCatch" class="button secondary" type="button">Reset</button>
-          </div>
-          <div class="arena" id="catchArena" role="group" aria-label="Game area">
-            <button class="star-target" id="starTarget" hidden type="button" aria-label="Catch the star">★</button>
-            <span class="arena-message" id="arenaMessage">Choose a difficulty and press Start.</span>
-          </div>
-        </div>
-        <!-- Live score, timer and rules -->
-        <aside class="panel game-sidebar">
-          <h2>Game status</h2>
-          <div class="score-row">
-            <span>Score</span>
-            <strong id="catchScore">0</strong>
-          </div>
-          <div class="score-row">
-            <span>Time left</span>
-            <strong id="catchTime">30</strong>
-          </div>
-          <div class="score-row">
-            <span>Personal best</span>
-            <strong id="catchBest">—</strong>
-          </div>
-          <p class="feedback" id="catchMessage" aria-live="polite"></p>
-          <h3>How to play</h3>
-          <ol>
-            <li>Select your difficulty.</li>
-            <li>Start the game timer.</li>
-            <li>Score 1 point on Easy, 2 on Medium or 3 on Hard.</li>
-            <li>Your score is saved automatically after 30 seconds.</li>
-          </ol>
-        </aside>
-      </section>
-    </main>
+    <main> <!-- Contenu principal -->
+      <!-- Titre et consignes -->
+      <section class="page-heading"> <!-- Présentation de la page -->
+        <a href="dashboard.html" class="back-link">← Back to dashboard</a> <!-- Retour au tableau de bord -->
+        <p class="eyebrow">SPEED CHALLENGE</p> <!-- Surtitre -->
+        <h1>Catch <span>the Star</span></h1> <!-- Titre principal -->
+        <p>Choose a level, start the timer and catch the moving target as often as possible.</p> <!-- Présentation -->
+      </section> <!-- Fin · section -->
+      <!-- Commandes et aire de jeu -->
+      <section class="game-layout"> <!-- Espace de jeu -->
+        <div class="panel game-main"> <!-- Plateau et commandes -->
+          <div class="game-toolbar"> <!-- Commandes du jeu -->
+            <div> <!-- Groupe de commandes -->
+              <label for="difficulty">Difficulty</label> <!-- Libellé · niveau de difficulté -->
+              <select id="difficulty"> <!-- Niveau de difficulté -->
+                <option value="easy">Easy</option> <!-- Choix proposé -->
+                <option value="medium">Medium</option> <!-- Choix proposé -->
+                <option value="hard">Hard</option> <!-- Choix proposé -->
+              </select> <!-- Fin · liste de choix -->
+            </div> <!-- Fin · groupe de commandes -->
+            <button id="startCatch" class="button primary" type="button">Start game</button> <!-- Démarre le décompte -->
+            <button id="resetCatch" class="button secondary" type="button">Reset</button> <!-- Réinitialise la manche -->
+          </div> <!-- Fin · groupe de commandes -->
+          <div class="arena" id="catchArena" role="group" aria-label="Game area"> <!-- Zone de jeu -->
+            <button class="star-target" id="starTarget" hidden type="button" aria-label="Catch the star">★</button> <!-- Étoile à attraper -->
+            <span class="arena-message" id="arenaMessage">Choose a difficulty and press Start.</span> <!-- Consigne de départ -->
+          </div> <!-- Fin · groupe de commandes -->
+        </div> <!-- Fin · groupe de commandes -->
+        <!-- Suivi de la manche -->
+        <aside class="panel game-sidebar"> <!-- Indicateurs et règles -->
+          <h2>Game status</h2> <!-- Titre de section -->
+          <div class="score-row"> <!-- Indicateur de partie -->
+            <span>Score</span> <!-- Libellé -->
+            <strong id="catchScore">0</strong> <!-- Score actuel -->
+          </div> <!-- Fin · groupe de commandes -->
+          <div class="score-row"> <!-- Indicateur de partie -->
+            <span>Time left</span> <!-- Libellé -->
+            <strong id="catchTime">30</strong> <!-- Temps restant -->
+          </div> <!-- Fin · groupe de commandes -->
+          <div class="score-row"> <!-- Indicateur de partie -->
+            <span>Personal best</span> <!-- Libellé -->
+            <strong id="catchBest">—</strong> <!-- Record personnel -->
+          </div> <!-- Fin · groupe de commandes -->
+          <p class="feedback" id="catchMessage" aria-live="polite"></p> <!-- Bilan de la manche -->
+          <h3>How to play</h3> <!-- Sous-titre -->
+          <ol> <!-- Liste des étapes -->
+            <li>Select your difficulty.</li> <!-- Règle du jeu -->
+            <li>Start the game timer.</li> <!-- Règle du jeu -->
+            <li>Score 1 point on Easy, 2 on Medium or 3 on Hard.</li> <!-- Règle du jeu -->
+            <li>Your score is saved automatically after 30 seconds.</li> <!-- Règle du jeu -->
+          </ol> <!-- Fin · liste des étapes -->
+        </aside> <!-- Fin · score et règles -->
+      </section> <!-- Fin · section -->
+    </main> <!-- Fin · contenu principal -->
 
-    <footer class="footer">
-      <p>ARCADE HUB · JavaScript + DOM · Chapter B</p>
-      <p>Browser-only learning project</p>
-    </footer>
-    <script src="../js/common.js"></script>
-    <script src="../js/catch.js"></script>
-  </body>
-</html>
+    <footer class="footer"> <!-- Pied de page -->
+      <p>ARCADE HUB · JavaScript + DOM · Chapter B</p> <!-- Référence du projet -->
+      <p>Browser-only learning project</p> <!-- Projet pédagogique local -->
+    </footer> <!-- Fin · pied de page -->
+    <script src="../js/common.js"></script> <!-- Charge les fonctions communes -->
+    <script src="../js/catch.js"></script> <!-- Script de la page -->
+  </body> <!-- Fin · contenu visible -->
+</html> <!-- Fin · document en anglais -->

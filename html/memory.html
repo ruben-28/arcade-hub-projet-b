@@ -1,73 +1,73 @@
-<!DOCTYPE html>
-<!-- Match eight pairs and track moves and elapsed time. -->
-<html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Memory Match | Arcade Hub</title>
-    <link rel="stylesheet" href="../css/style.css">
-  </head>
-  <body>
-    <header class="topbar">
-      <a class="brand" href="dashboard.html">◆ ARCADE<span>HUB</span></a>
-      <nav aria-label="Main navigation">
-        <a href="dashboard.html">Dashboard</a>
-        <a href="catch.html">Catch the Star</a>
-        <a href="memory.html">Memory Match</a>
-        <a href="dashboard.html#history">Scores</a>
-      </nav>
-    </header>
+<!DOCTYPE html> <!-- Déclaration HTML5 -->
+<!-- Huit paires à retrouver -->
+<html lang="en"> <!-- Document en anglais -->
+  <head> <!-- Métadonnées -->
+    <meta charset="UTF-8"> <!-- Encodage UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adaptation aux écrans mobiles -->
+    <title>Memory Match | Arcade Hub</title> <!-- Titre de l’onglet -->
+    <link rel="stylesheet" href="../css/style.css"> <!-- Feuille de styles commune -->
+  </head> <!-- Fin · métadonnées -->
+  <body> <!-- Contenu visible -->
+    <header class="topbar"> <!-- Barre supérieure -->
+      <a class="brand" href="dashboard.html">◆ ARCADE<span>HUB</span></a> <!-- Logo cliquable -->
+      <nav aria-label="Main navigation"> <!-- Navigation -->
+        <a href="dashboard.html">Dashboard</a> <!-- Lien de navigation -->
+        <a href="catch.html">Catch the Star</a> <!-- Lien de navigation -->
+        <a href="memory.html">Memory Match</a> <!-- Lien de navigation -->
+        <a href="dashboard.html#history">Scores</a> <!-- Lien de navigation -->
+      </nav> <!-- Fin · navigation -->
+    </header> <!-- Fin · barre supérieure -->
 
-    <main>
-      <!-- Page title and instructions -->
-      <section class="page-heading">
-        <a href="dashboard.html" class="back-link">← Back to dashboard</a>
-        <p class="eyebrow">LOGIC CHALLENGE</p>
-        <h1>Memory <span>Match</span></h1>
-        <p>Find eight matching pairs in the fewest moves possible.</p>
-      </section>
-      <!-- Controls and playing area -->
-      <section class="game-layout">
-        <div class="panel game-main">
-          <div class="game-toolbar">
-            <button id="startMemory" class="button primary" type="button">New game</button>
-            <button id="resetMemory" class="button secondary" type="button">Reset</button>
-          </div>
-          <div class="memory-grid" id="memoryGrid" role="group" aria-label="Memory game board"></div>
-          <p class="muted">Start with 200 points. Each move costs 5 points and each second costs 1. Minimum score is 10.</p>
-        </div>
-        <!-- Live score, timer and rules -->
-        <aside class="panel game-sidebar">
-          <h2>Game status</h2>
-          <div class="score-row">
-            <span>Moves</span>
-            <strong id="memoryMoves">0</strong>
-          </div>
-          <div class="score-row">
-            <span>Pairs found</span>
-            <strong id="memoryPairs">0 / 8</strong>
-          </div>
-          <div class="score-row">
-            <span>Elapsed time</span>
-            <strong id="memoryTime">0:00</strong>
-          </div>
-          <p class="feedback" id="memoryMessage" aria-live="polite"></p>
-          <h3>How to play</h3>
-          <ol>
-            <li>Flip two cards.</li>
-            <li>Keep the matching pair visible.</li>
-            <li>Remember the location of each symbol.</li>
-            <li>Finish all pairs to win.</li>
-          </ol>
-        </aside>
-      </section>
-    </main>
+    <main> <!-- Contenu principal -->
+      <!-- Titre et consignes -->
+      <section class="page-heading"> <!-- Présentation de la page -->
+        <a href="dashboard.html" class="back-link">← Back to dashboard</a> <!-- Retour au tableau de bord -->
+        <p class="eyebrow">LOGIC CHALLENGE</p> <!-- Surtitre -->
+        <h1>Memory <span>Match</span></h1> <!-- Titre principal -->
+        <p>Find eight matching pairs in the fewest moves possible.</p> <!-- Présentation -->
+      </section> <!-- Fin · section -->
+      <!-- Commandes et aire de jeu -->
+      <section class="game-layout"> <!-- Espace de jeu -->
+        <div class="panel game-main"> <!-- Plateau et commandes -->
+          <div class="game-toolbar"> <!-- Commandes du jeu -->
+            <button id="startMemory" class="button primary" type="button">New game</button> <!-- Distribue les cartes -->
+            <button id="resetMemory" class="button secondary" type="button">Reset</button> <!-- Réinitialise les cartes -->
+          </div> <!-- Fin · groupe de commandes -->
+          <div class="memory-grid" id="memoryGrid" role="group" aria-label="Memory game board"></div> <!-- Grille des cartes -->
+          <p class="muted">Start with 200 points. Each move costs 5 points and each second costs 1. Minimum score is 10.</p> <!-- Information secondaire -->
+        </div> <!-- Fin · groupe de commandes -->
+        <!-- Suivi de la partie -->
+        <aside class="panel game-sidebar"> <!-- Indicateurs et règles -->
+          <h2>Game status</h2> <!-- Titre de section -->
+          <div class="score-row"> <!-- Indicateur de partie -->
+            <span>Moves</span> <!-- Libellé -->
+            <strong id="memoryMoves">0</strong> <!-- Nombre de coups -->
+          </div> <!-- Fin · groupe de commandes -->
+          <div class="score-row"> <!-- Indicateur de partie -->
+            <span>Pairs found</span> <!-- Libellé -->
+            <strong id="memoryPairs">0 / 8</strong> <!-- Paires trouvées -->
+          </div> <!-- Fin · groupe de commandes -->
+          <div class="score-row"> <!-- Indicateur de partie -->
+            <span>Elapsed time</span> <!-- Libellé -->
+            <strong id="memoryTime">0:00</strong> <!-- Temps écoulé -->
+          </div> <!-- Fin · groupe de commandes -->
+          <p class="feedback" id="memoryMessage" aria-live="polite"></p> <!-- Message de partie -->
+          <h3>How to play</h3> <!-- Sous-titre -->
+          <ol> <!-- Liste des étapes -->
+            <li>Flip two cards.</li> <!-- Règle du jeu -->
+            <li>Keep the matching pair visible.</li> <!-- Règle du jeu -->
+            <li>Remember the location of each symbol.</li> <!-- Règle du jeu -->
+            <li>Finish all pairs to win.</li> <!-- Règle du jeu -->
+          </ol> <!-- Fin · liste des étapes -->
+        </aside> <!-- Fin · score et règles -->
+      </section> <!-- Fin · section -->
+    </main> <!-- Fin · contenu principal -->
 
-    <footer class="footer">
-      <p>ARCADE HUB · JavaScript + DOM · Chapter B</p>
-      <p>Browser-only learning project</p>
-    </footer>
-    <script src="../js/common.js"></script>
-    <script src="../js/memory.js"></script>
-  </body>
-</html>
+    <footer class="footer"> <!-- Pied de page -->
+      <p>ARCADE HUB · JavaScript + DOM · Chapter B</p> <!-- Référence du projet -->
+      <p>Browser-only learning project</p> <!-- Projet pédagogique local -->
+    </footer> <!-- Fin · pied de page -->
+    <script src="../js/common.js"></script> <!-- Charge les fonctions communes -->
+    <script src="../js/memory.js"></script> <!-- Script de la page -->
+  </body> <!-- Fin · contenu visible -->
+</html> <!-- Fin · document en anglais -->

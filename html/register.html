@@ -1,95 +1,59 @@
-<!DOCTYPE html>
-<!-- Create a player profile in this browser. -->
-<html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Register | Arcade Hub</title>
-    <link rel="stylesheet" href="../css/style.css">
-  </head>
-  <body>
-    <header class="topbar">
-      <a class="brand" href="index.html">◆ ARCADE<span>HUB</span></a>
-      <nav>
-        <a href="index.html">Sign in</a>
-        <a href="register.html">Register</a>
-      </nav>
-    </header>
+<!DOCTYPE html> <!-- Déclaration HTML5 -->
+<!-- Création du profil local -->
+<html lang="en"> <!-- Document en anglais -->
+  <head> <!-- Métadonnées -->
+    <meta charset="UTF-8"> <!-- Encodage UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adaptation aux écrans mobiles -->
+    <title>Register | Arcade Hub</title> <!-- Titre de l’onglet -->
+    <link rel="stylesheet" href="../css/style.css"> <!-- Feuille de styles commune -->
+  </head> <!-- Fin · métadonnées -->
+  <body> <!-- Contenu visible -->
+    <header class="topbar"> <!-- Barre supérieure -->
+      <a class="brand" href="index.html">◆ ARCADE<span>HUB</span></a> <!-- Logo cliquable -->
+      <nav> <!-- Navigation -->
+        <a href="index.html">Sign in</a> <!-- Lien de navigation -->
+        <a href="register.html">Register</a> <!-- Lien de navigation -->
+      </nav> <!-- Fin · navigation -->
+    </header> <!-- Fin · barre supérieure -->
 
-    <main>
-      <!-- Player introduction and account form -->
-      <section class="auth-layout">
-        <div class="hero-copy">
-          <span class="eyebrow">NEW PLAYER</span>
-          <h1>Start your<br><span>arcade journey.</span></h1>
-          <p>Create a player profile to save your progress in this browser.</p>
-        </div>
-        <!-- Account details and validation feedback -->
-        <section class="panel auth-card">
-          <p class="eyebrow">JOIN ARCADE HUB</p>
-          <h2>Create account</h2>
-          <p class="muted">Use a test password. This demo stores it as plain text in your browser.</p>
-          <!-- Profile and password validation -->
-          <form id="registerForm">
-            <label for="firstName">First name</label>
-            <input
-              id="firstName"
-              name="firstName"
-              type="text"
-              maxlength="40"
-              autocomplete="given-name"
-              required
-            >
-            <label for="lastName">Last name</label>
-            <input
-              id="lastName"
-              name="lastName"
-              type="text"
-              maxlength="40"
-              autocomplete="family-name"
-              required
-            >
-            <label for="registerEmail">Email</label>
-            <input
-              id="registerEmail"
-              name="email"
-              type="email"
-              placeholder="player@example.com"
-              autocomplete="email"
-              required
-            >
-            <label for="registerPassword">Password</label>
-            <input
-              id="registerPassword"
-              name="password"
-              type="password"
-              autocomplete="new-password"
-              placeholder="At least 6 characters"
-              minlength="6"
-              required
-            >
-            <label for="confirmPassword">Confirm password</label>
-            <input
-              id="confirmPassword"
-              name="confirmPassword"
-              type="password"
-              autocomplete="new-password"
-              placeholder="Repeat password"
-              required
-            >
-            <p class="feedback" id="registerMessage" aria-live="polite"></p>
-            <button class="button primary" type="submit">Register</button>
-          </form>
-          <p class="switch">Already registered? <a href="index.html">Sign in</a></p>
-        </section>
-      </section>
-    </main>
+    <main> <!-- Contenu principal -->
+      <!-- Présentation et formulaire -->
+      <section class="auth-layout"> <!-- Espace de connexion ou d’inscription -->
+        <div class="hero-copy"> <!-- Introduction -->
+          <span class="eyebrow">NEW PLAYER</span> <!-- Surtitre -->
+          <h1>Start your<br><span>arcade journey.</span></h1> <!-- Titre principal -->
+          <p>Create a player profile to save your progress in this browser.</p> <!-- Présentation -->
+        </div> <!-- Fin · groupe de commandes -->
+        <!-- Compte et validation -->
+        <section class="panel auth-card"> <!-- Accès au compte -->
+          <p class="eyebrow">JOIN ARCADE HUB</p> <!-- Surtitre -->
+          <h2>Create account</h2> <!-- Titre de section -->
+          <p class="muted">Use a test password. This demo stores it as plain text in your browser.</p> <!-- Information secondaire -->
+          <!-- Profil et vérification du mot de passe -->
+          <form id="registerForm"> <!-- Formulaire d’inscription -->
+            <label for="firstName">First name</label> <!-- Libellé · prénom -->
+            <input id="firstName" name="firstName" type="text" maxlength="40" autocomplete="given-name" required > <!-- Prénom -->
+            <label for="lastName">Last name</label> <!-- Libellé · nom de famille -->
+            <input id="lastName" name="lastName" type="text" maxlength="40" autocomplete="family-name" required > <!-- Nom de famille -->
+            <label for="registerEmail">Email</label> <!-- Libellé · courriel du compte -->
+            <input id="registerEmail" name="email" type="email" placeholder="player@example.com" autocomplete="email" required > <!-- Courriel du compte -->
+            <label for="registerPassword">Password</label> <!-- Libellé · choix du mot de passe -->
+            <input id="registerPassword" name="password" type="password" autocomplete="new-password" placeholder="At least 6 characters" minlength="6" required > <!-- Choix du mot de passe -->
+            <label for="confirmPassword">Confirm password</label> <!-- Libellé · confirmation du mot de passe -->
+            <input id="confirmPassword" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Repeat password" required > <!-- Confirmation du mot de passe -->
+            <p class="feedback" id="registerMessage" aria-live="polite"></p> <!-- Retour d’inscription -->
+            <button class="button primary" type="submit">Register</button> <!-- Valide le formulaire -->
+          </form> <!-- Fin · formulaire -->
+          <p class="switch">Already registered? <a href="index.html">Sign in</a></p> <!-- Changement de formulaire -->
+        </section> <!-- Fin · section -->
+      </section> <!-- Fin · section -->
+    </main> <!-- Fin · contenu principal -->
 
-    <footer class="footer">
-      <p>ARCADE HUB · JavaScript + DOM · Chapter B</p>
-      <p>Browser-only learning project</p>
-    </footer>
-    <script src="../js/common.js"></script>
-    <script src="../js/auth.js"></script>
-  </body>
-</html>
+    <footer class="footer"> <!-- Pied de page -->
+      <p>ARCADE HUB · JavaScript + DOM · Chapter B</p> <!-- Référence du projet -->
+      <p>Browser-only learning project</p> <!-- Projet pédagogique local -->
+    </footer> <!-- Fin · pied de page -->
+    <script src="../js/common.js"></script> <!-- Charge les fonctions communes -->
+    <script src="../js/auth.js"></script> <!-- Script de la page -->
+  </body> <!-- Fin · contenu visible -->
+</html> <!-- Fin · document en anglais -->
