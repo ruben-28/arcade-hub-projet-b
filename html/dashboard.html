@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<!-- Browse games, player statistics and past results. -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Arcade Hub</title>
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="dashboard.html">◆ ARCADE<span>HUB</span></a>
+      <nav aria-label="Main navigation">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="catch.html">Catch the Star</a>
+        <a href="memory.html">Memory Match</a>
+        <a href="dashboard.html#history">Scores</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Page title and instructions -->
+      <section class="page-heading">
+        <p class="eyebrow">YOUR PLAYER SPACE</p>
+        <h1>Ready for your <span>next challenge?</span></h1>
+        <p>Choose your game and improve your personal best.</p>
+      </section>
+      <!-- Personal totals filled by dashboard.js -->
+      <section class="stats" aria-label="Player statistics">
+
+        <article class="panel stat">
+          <span class="muted">Player</span>
+          <strong id="playerName">Guest</strong>
+        </article>
+
+        <article class="panel stat">
+          <span class="muted">Games played</span>
+          <strong id="gamesPlayed">—</strong>
+        </article>
+
+        <article class="panel stat">
+          <span class="muted">Total points</span>
+          <strong id="totalPoints">—</strong>
+        </article>
+
+        <article class="panel stat">
+          <span class="muted">Last activity</span>
+          <strong id="lastActivity">—</strong>
+        </article>
+      </section>
+      <!-- Two playable games and two upcoming titles -->
+      <section class="section">
+        <div class="section-heading">
+          <h2>Pick a game</h2>
+          <span class="muted">2 playable games</span>
+        </div>
+        <div class="games-grid">
+
+          <article class="game-card">
+            <img src="../img/catch.svg" alt="Star target in a night sky">
+            <div class="game-copy">
+              <span class="chip">SPEED GAME</span>
+              <h3>Catch the Star</h3>
+              <p>Click the moving star to score before time runs out. Choose your difficulty.</p>
+              <a class="button primary" href="catch.html">Open game</a>
+            </div>
+          </article>
+
+          <article class="game-card">
+            <img src="../img/memory.svg" alt="Pairs of colorful game cards">
+            <div class="game-copy">
+              <span class="chip">BRAIN GAME</span>
+              <h3>Memory Match</h3>
+              <p>Flip cards, remember their symbols and match all pairs with fewer moves.</p>
+              <a class="button primary" href="memory.html">Open game</a>
+            </div>
+          </article>
+
+          <article class="game-card upcoming">
+            <div class="placeholder-art">♟</div>
+            <div class="game-copy">
+              <span class="chip">COMING SOON</span>
+              <h3>Strategy Quest</h3>
+              <p>A strategy challenge for future development.</p>
+              <span class="button disabled">In development</span>
+            </div>
+          </article>
+
+          <article class="game-card upcoming">
+            <div class="placeholder-art">?</div>
+            <div class="game-copy">
+              <span class="chip">COMING SOON</span>
+              <h3>Quiz Master</h3>
+              <p>Trivia questions and bonus rounds.</p>
+              <span class="button disabled">In development</span>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- Filter the latest results by player -->
+      <section class="panel history" id="history">
+        <h2>Recent activity</h2>
+        <p class="muted">Up to 15 recent scores on this browser.</p>
+        <label for="historyFilter">Show scores for</label>
+        <select id="historyFilter">
+          <option value="all">All players</option>
+          <option value="mine">Only me</option>
+        </select>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Recent scores">
+          <table>
+            <thead>
+              <tr>
+                <th>Player</th>
+                <th>Game</th>
+                <th>Score</th>
+                <th>Details</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody id="historyBody">
+              <tr>
+                <td colspan="5">No recorded games yet</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <button id="logoutButton" type="button" class="button secondary">Log out</button>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>ARCADE HUB · JavaScript + DOM · Chapter B</p>
+      <p>Browser-only learning project</p>
+    </footer>
+    <script src="../js/common.js"></script>
+    <script src="../js/dashboard.js"></script>
+  </body>
+</html>

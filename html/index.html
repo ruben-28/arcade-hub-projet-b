@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<!-- Sign in with an existing player account. -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in | Arcade Hub</title>
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html">◆ ARCADE<span>HUB</span></a>
+      <nav>
+        <a href="index.html">Sign in</a>
+        <a href="register.html">Register</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Player introduction and account form -->
+      <section class="auth-layout">
+        <div class="hero-copy">
+          <span class="eyebrow">WELCOME TO YOUR ARCADE</span>
+          <h1>Play. Improve.<br><span>Beat your best.</span></h1>
+          <p>Two challenges. One player profile. Compare your scores with other players on this browser.</p>
+          <div class="feature-list">
+            <span>★ Two games</span>
+            <span>★ Personal scores</span>
+            <span>★ Progress history</span>
+          </div>
+        </div>
+        <!-- Account details and validation feedback -->
+        <section class="panel auth-card">
+          <p class="eyebrow">PLAYER LOGIN</p>
+          <h2>Welcome back</h2>
+          <p class="muted">Sign in to track your scores and achievements.</p>
+          <!-- Credentials for an existing player -->
+          <form id="loginForm">
+            <label for="loginEmail">Email</label>
+            <input
+              id="loginEmail"
+              name="email"
+              type="email"
+              placeholder="player@example.com"
+              autocomplete="email"
+              required
+            >
+            <label for="loginPassword">Password</label>
+            <input
+              id="loginPassword"
+              name="password"
+              type="password"
+              placeholder="Enter your password"
+              required
+              autocomplete="current-password"
+            >
+            <p class="feedback" id="loginMessage" aria-live="polite"></p>
+            <button class="button primary" type="submit">Sign in</button>
+          </form>
+          <p class="switch">New player? <a href="register.html">Create an account</a></p>
+        </section>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>ARCADE HUB · JavaScript + DOM · Chapter B</p>
+      <p>Browser-only learning project</p>
+    </footer>
+    <script src="../js/common.js"></script>
+    <script src="../js/auth.js"></script>
+  </body>
+</html>

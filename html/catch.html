@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<!-- Catch a moving star during a timed round. -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catch the Star | Arcade Hub</title>
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="dashboard.html">◆ ARCADE<span>HUB</span></a>
+      <nav aria-label="Main navigation">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="catch.html">Catch the Star</a>
+        <a href="memory.html">Memory Match</a>
+        <a href="dashboard.html#history">Scores</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Page title and instructions -->
+      <section class="page-heading">
+        <a href="dashboard.html" class="back-link">← Back to dashboard</a>
+        <p class="eyebrow">SPEED CHALLENGE</p>
+        <h1>Catch <span>the Star</span></h1>
+        <p>Choose a level, start the timer and catch the moving target as often as possible.</p>
+      </section>
+      <!-- Controls and playing area -->
+      <section class="game-layout">
+        <div class="panel game-main">
+          <div class="game-toolbar">
+            <div>
+              <label for="difficulty">Difficulty</label>
+              <select id="difficulty">
+                <option value="easy">Easy</option>
+                <option value="medium">Medium</option>
+                <option value="hard">Hard</option>
+              </select>
+            </div>
+            <button id="startCatch" class="button primary" type="button">Start game</button>
+            <button id="resetCatch" class="button secondary" type="button">Reset</button>
+          </div>
+          <div class="arena" id="catchArena" role="group" aria-label="Game area">
+            <button class="star-target" id="starTarget" hidden type="button" aria-label="Catch the star">★</button>
+            <span class="arena-message" id="arenaMessage">Choose a difficulty and press Start.</span>
+          </div>
+        </div>
+        <!-- Live score, timer and rules -->
+        <aside class="panel game-sidebar">
+          <h2>Game status</h2>
+          <div class="score-row">
+            <span>Score</span>
+            <strong id="catchScore">0</strong>
+          </div>
+          <div class="score-row">
+            <span>Time left</span>
+            <strong id="catchTime">30</strong>
+          </div>
+          <div class="score-row">
+            <span>Personal best</span>
+            <strong id="catchBest">—</strong>
+          </div>
+          <p class="feedback" id="catchMessage" aria-live="polite"></p>
+          <h3>How to play</h3>
+          <ol>
+            <li>Select your difficulty.</li>
+            <li>Start the game timer.</li>
+            <li>Score 1 point on Easy, 2 on Medium or 3 on Hard.</li>
+            <li>Your score is saved automatically after 30 seconds.</li>
+          </ol>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>ARCADE HUB · JavaScript + DOM · Chapter B</p>
+      <p>Browser-only learning project</p>
+    </footer>
+    <script src="../js/common.js"></script>
+    <script src="../js/catch.js"></script>
+  </body>
+</html>

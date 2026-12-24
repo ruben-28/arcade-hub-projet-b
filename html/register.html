@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<!-- Create a player profile in this browser. -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Arcade Hub</title>
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html">◆ ARCADE<span>HUB</span></a>
+      <nav>
+        <a href="index.html">Sign in</a>
+        <a href="register.html">Register</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Player introduction and account form -->
+      <section class="auth-layout">
+        <div class="hero-copy">
+          <span class="eyebrow">NEW PLAYER</span>
+          <h1>Start your<br><span>arcade journey.</span></h1>
+          <p>Create a player profile to save your progress in this browser.</p>
+        </div>
+        <!-- Account details and validation feedback -->
+        <section class="panel auth-card">
+          <p class="eyebrow">JOIN ARCADE HUB</p>
+          <h2>Create account</h2>
+          <p class="muted">Use a test password. This demo stores it as plain text in your browser.</p>
+          <!-- Profile and password validation -->
+          <form id="registerForm">
+            <label for="firstName">First name</label>
+            <input
+              id="firstName"
+              name="firstName"
+              type="text"
+              maxlength="40"
+              autocomplete="given-name"
+              required
+            >
+            <label for="lastName">Last name</label>
+            <input
+              id="lastName"
+              name="lastName"
+              type="text"
+              maxlength="40"
+              autocomplete="family-name"
+              required
+            >
+            <label for="registerEmail">Email</label>
+            <input
+              id="registerEmail"
+              name="email"
+              type="email"
+              placeholder="player@example.com"
+              autocomplete="email"
+              required
+            >
+            <label for="registerPassword">Password</label>
+            <input
+              id="registerPassword"
+              name="password"
+              type="password"
+              autocomplete="new-password"
+              placeholder="At least 6 characters"
+              minlength="6"
+              required
+            >
+            <label for="confirmPassword">Confirm password</label>
+            <input
+              id="confirmPassword"
+              name="confirmPassword"
+              type="password"
+              autocomplete="new-password"
+              placeholder="Repeat password"
+              required
+            >
+            <p class="feedback" id="registerMessage" aria-live="polite"></p>
+            <button class="button primary" type="submit">Register</button>
+          </form>
+          <p class="switch">Already registered? <a href="index.html">Sign in</a></p>
+        </section>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>ARCADE HUB · JavaScript + DOM · Chapter B</p>
+      <p>Browser-only learning project</p>
+    </footer>
+    <script src="../js/common.js"></script>
+    <script src="../js/auth.js"></script>
+  </body>
+</html>

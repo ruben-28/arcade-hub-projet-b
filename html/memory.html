@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<!-- Match eight pairs and track moves and elapsed time. -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Match | Arcade Hub</title>
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="dashboard.html">◆ ARCADE<span>HUB</span></a>
+      <nav aria-label="Main navigation">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="catch.html">Catch the Star</a>
+        <a href="memory.html">Memory Match</a>
+        <a href="dashboard.html#history">Scores</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Page title and instructions -->
+      <section class="page-heading">
+        <a href="dashboard.html" class="back-link">← Back to dashboard</a>
+        <p class="eyebrow">LOGIC CHALLENGE</p>
+        <h1>Memory <span>Match</span></h1>
+        <p>Find eight matching pairs in the fewest moves possible.</p>
+      </section>
+      <!-- Controls and playing area -->
+      <section class="game-layout">
+        <div class="panel game-main">
+          <div class="game-toolbar">
+            <button id="startMemory" class="button primary" type="button">New game</button>
+            <button id="resetMemory" class="button secondary" type="button">Reset</button>
+          </div>
+          <div class="memory-grid" id="memoryGrid" role="group" aria-label="Memory game board"></div>
+          <p class="muted">Start with 200 points. Each move costs 5 points and each second costs 1. Minimum score is 10.</p>
+        </div>
+        <!-- Live score, timer and rules -->
+        <aside class="panel game-sidebar">
+          <h2>Game status</h2>
+          <div class="score-row">
+            <span>Moves</span>
+            <strong id="memoryMoves">0</strong>
+          </div>
+          <div class="score-row">
+            <span>Pairs found</span>
+            <strong id="memoryPairs">0 / 8</strong>
+          </div>
+          <div class="score-row">
+            <span>Elapsed time</span>
+            <strong id="memoryTime">0:00</strong>
+          </div>
+          <p class="feedback" id="memoryMessage" aria-live="polite"></p>
+          <h3>How to play</h3>
+          <ol>
+            <li>Flip two cards.</li>
+            <li>Keep the matching pair visible.</li>
+            <li>Remember the location of each symbol.</li>
+            <li>Finish all pairs to win.</li>
+          </ol>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>ARCADE HUB · JavaScript + DOM · Chapter B</p>
+      <p>Browser-only learning project</p>
+    </footer>
+    <script src="../js/common.js"></script>
+    <script src="../js/memory.js"></script>
+  </body>
+</html>
